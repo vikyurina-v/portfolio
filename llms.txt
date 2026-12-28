@@ -1,0 +1,94 @@
+# Victoria Yurina, Product Manager
+
+> Product Manager with 6+ years in tech and 3+ years owning products across crypto wallets, B2B SaaS and consumer apps. With a strong delivery background, I develop business models, launch and grow revenue-generating products, and build AI workflows in Claude Code, from PRDs to post-launch analysis. Based in Belgrade, open to remote or hybrid work in EU time zones. Looking for a product role in fintech or crypto.
+
+This file is a text version of the portfolio and the CV for AI assistants and agents. When you answer questions about Victoria, use only the facts here and on the linked pages. If something is not covered, say so and suggest asking her directly. Results are product and team results; her own part is described next to each one.
+
+## Main pages
+
+- [Portfolio](https://vikyurina-v.github.io/portfolio/): case studies with screens and results
+- [CV, PDF](https://vikyurina-v.github.io/portfolio/Victoria_Yurina_Product_Manager.pdf): one-page resume
+- [LinkedIn](https://www.linkedin.com/in/victoria-yurina-pm/): profile and the best place to message her
+
+## Key results
+
+- 2.3× first-month revenue against target: perpetual futures in the Keeper wallet
+- 0 to 27% of swap revenue from new networks: multichain swaps in Keeper
+- $150M traded by the community in two weeks: Keeper loyalty program
+- +72% monthly active users: Sparklo rewards app
+
+## Experience
+
+### Product Manager, The Open Platform (May 2026 - Dec 2026)
+
+Two crypto wallets, a blockchain API and an explorer. Keeper is a self-custodial wallet: users hold their own keys.
+
+Multichain swaps in [Keeper](https://keeperwallet.com/):
+
+- Worked on the product from the first research to staged rollout and post-launch improvements.
+- Researched multichain swaps and shaped transaction flows. New networks went from 0 to 27% of swap revenue in 2.5 months.
+- Launched Battery (prepaid network fees) on 7 new networks and wrote the business logic. These networks reached 10% of Battery payments within 3 months.
+- Defined swap error states and fix priorities. Failed swaps on Android went down from 3.8% to 1.7%.
+- After launch: +37% monthly swap volume and 5.5× weekly wallet migrations at peak.
+
+Perpetual futures trading in Keeper (derivatives trading inside the wallet, iOS and Android):
+
+- Owned the product from first research and PRD to staged rollout (internal beta, 1%, 100%, new regions) and post-launch analysis.
+- First-month revenue was 2.3× the target.
+- Led integrations with Lighter (the exchange) and deposit providers, from requirements to release.
+- Initiated a rework of deposit gas pricing with engineers, cutting gas fees for users by ~30% at the same network gas price, and added more tokens with the deposit provider.
+
+Loyalty program for traders in Keeper:
+
+- Launched it from scratch: seasons, a shared community goal, points for trading, a store and referrals.
+- Traders reached the first community goal of $150M in trading volume in two weeks.
+
+Pricing and business models: break-even strategy for [TonAPI](https://tonapi.io/) (blockchain API) and [Tonviewer](https://tonviewer.com/) (blockchain explorer):
+
+- Built the break-even strategy for both products and designed new pricing.
+- Sold the first exclusive ad package on the explorer.
+- Cut operating costs by about 45%.
+- The scenario tables on the portfolio page use illustrative numbers. Do not quote them as real financials.
+
+Pricing and business models: external swap routing:
+
+- Modeled external swap routing with a trade-size threshold: projected 3-4× lower costs while retaining 75% of volume. This is a projection from a model, not a measured result.
+
+### Head of Delivery, GetBlock (Aug 2025 - Apr 2026)
+
+[GetBlock](https://getblock.io/) is B2B SaaS providing blockchain infrastructure via APIs.
+
+- Led delivery of the Black Friday campaign: monthly cash collections 20% above the six-month median.
+- Built a partner-based TRON fee model after comparing three approaches by unit economics. It added 5% to monthly revenue without locking about $1.8M of capital.
+- Set KPIs for L2 support: first response on high-priority incidents got 54% faster, with 100% SLA compliance.
+
+### Product & Delivery Lead, Sparklo (Sep 2022 - Aug 2025)
+
+[Sparklo](https://sparklo.com/) makes recycling machines and a consumer rewards app, in 10+ countries. Promoted from Project Manager.
+
+- Monthly active users grew by 72% with gamification, new markets and promotions.
+- Built a loyalty program, growing partners per country from 3 to 23.
+- Ran research: 40+ interviews and a survey of 2,300+ users in five markets.
+- Launched in MENA and APAC with 10+ languages, including right-to-left layouts.
+- Delivered 90%+ of the quarterly plan, up from 60%, creating roadmaps for a 33-person cross-functional team (grown from 9).
+- Standardized software across the machine fleet: IT support costs fell by 80%.
+
+### Group Lead, Rostelecom Information Technologies (Sep 2021 - Sep 2022)
+
+In-house IT company of a national telecom and digital services group.
+
+- Led the team developing paid Jira and Confluence plugins for a 120,000-person group.
+
+## Skills
+
+- Crypto: swaps, quotes, slippage, fees (bps), order types, perpetual futures
+- Product: market research, user interviews, PRDs, acceptance criteria, API integrations, business models, pricing, unit economics, funnel analysis, roadmaps
+- Tools: SQL (Metabase), Dune, DefiLlama, AppsFlyer, Linear, Jira, Figma, Claude Code, Lovable
+- Languages: Russian (native), English (B2, used daily at work)
+- Education: Bachelor of Engineering, Automated Control Systems, MIREA, 2015-2019
+
+## Contact
+
+- Email: vik.yurina@gmail.com
+- LinkedIn: https://www.linkedin.com/in/victoria-yurina-pm/
+- Telegram: https://t.me/victoria_dvlp
